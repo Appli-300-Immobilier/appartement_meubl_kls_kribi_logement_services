@@ -1,7 +1,7 @@
-# To-Do List for Appartement meubl� KLS Kribi Logement Services Website
+# To-Do List for Appartement meublé KLS Kribi Logement Services Website
 
 ## Project Overview
-- **Company Name:** Appartement meubl� KLS Kribi Logement Services
+- **Company Name:** Appartement meublé KLS Kribi Logement Services
 - **Directory:** appartement_meubl_kls_kribi_logement_services
 - **Address/Contact:** 
   - " Produit/service
@@ -30,7 +30,7 @@
 ### 2. Configuration
 - [ ] Update package.json:
   - Name: appartement-meubl-kls-kribi-logement-services  - Version: 0.1.0- [ ] Update index.html:
-  - Title: Appartement meubl� KLS Kribi Logement Services  - Meta description: https://www.facebook.com/profile.php?id=100064140938896...
+  - Title: Appartement meublé KLS Kribi Logement Services  - Meta description: https://www.facebook.com/profile.php?id=100064140938896...
 ### 3. Branding & Content
 - [ ] **Logo:** 
   - Source: Create a placeholder logo  - Action: Copy to src/assets/logo.png (or svg).
@@ -46,7 +46,7 @@ theme.extend.colors.primary to match the brand.
 
 ### 4. Content Integration
 - [ ] **Home Page (src/pages/public/Home.jsx):
-  - Replace the hero title with "Appartement meubl� KLS Kribi Logement Services".
+  - Replace the hero title with "Appartement meublé KLS Kribi Logement Services".
   - Update the subtitle with: "https://www.facebook.com/profile.php?id=100064140938896".
   - Update "Featured Products" if specific images/products are provided (currently using mock data).
 - [ ] **About Page (src/pages/public/About.jsx):
